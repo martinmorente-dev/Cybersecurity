@@ -19,11 +19,11 @@ I am especially interested in:
 
 - Blue Team and incident response
 - System and network security
-- Cloud security
 - Web application security
 - Security automation and scripting
 - DFIR (Forensics & Incident Response)
 - Purple team
+- Digital Forensics
 
 ## Projects
 
