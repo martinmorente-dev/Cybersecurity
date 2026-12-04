@@ -32,7 +32,7 @@ Personal and collaborative cybersecurity projects. Each project has its own fold
 | Project | Area | Description | Status |
 |---|---|---|---|
 
-### Digital Forensics
+## Digital Forensics
 
 A centralized repository dedicated to the study, development, and documentation of **Digital Forensics** and its various fields of application.
 
