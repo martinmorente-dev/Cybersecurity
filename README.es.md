@@ -33,6 +33,24 @@ Proyectos de ciberseguridad personales y colaborativos. Cada proyecto tiene su p
 | Proyecto | Área | Descripción | Estado |
 |---|---|---|---|
 
+## Informática Forense Digital
+
+Repositorio centralizado dedicado al estudio, desarrollo y documentación de la Informática Forense Digital y sus distintas áreas de aplicación.
+
+El proyecto reúne investigaciones y casos prácticos, herramientas propias, scripts, metodologías, documentación técnica, plantillas y recursos relacionados con el análisis forense y la investigación de evidencias digitales.
+
+Abarca diferentes disciplinas, entre ellas el análisis forense de discos y sistemas de archivos, el análisis de memoria, la investigación del tráfico de red, el análisis de programas maliciosos y la respuesta ante incidentes de seguridad.
+
+Incluye también el desarrollo de herramientas propias, como FOXDD, orientada a la adquisición forense de discos y a la verificación de la integridad de las evidencias mediante funciones hash.
+
+El objetivo es construir una colección organizada de conocimientos, procedimientos y herramientas que permita documentar investigaciones, poner en práctica técnicas forenses y profundizar en el ámbito de la ciberseguridad.
+
+Áreas principales: Informática Forense · Análisis de Sistemas de Archivos · Análisis Forense de Memoria · Análisis Forense de Redes · Análisis de Malware · Respuesta ante Incidentes.
+
+Finalidad: Educativa, de investigación y para actividades profesionales autorizadas.
+
+🔗 <strong>Repositorio</strong>: [Informatica Forense Digital](https://github.com/martinmorente-dev/Digital-Forensics/tree/main)
+
 ## Laboratorios y write-ups
 
 Ejercicios prácticos realizados durante cursos, plataformas o estudio personal. Cada laboratorio incluye un write-up que explica el objetivo, la metodología, los comandos, los hallazgos y las lecciones aprendidas.
