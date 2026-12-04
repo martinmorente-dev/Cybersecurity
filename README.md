@@ -32,6 +32,24 @@ Personal and collaborative cybersecurity projects. Each project has its own fold
 | Project | Area | Description | Status |
 |---|---|---|---|
 
+### Digital Forensics
+
+A centralized repository dedicated to the study, development, and documentation of **Digital Forensics** and its various fields of application.
+
+This project brings together investigations and practical cases, custom-built tools, scripts, methodologies, technical documentation, templates, and resources related to forensic analysis and digital evidence investigation.
+
+It covers several disciplines, including disk and file system forensics, memory analysis, network traffic investigation, malware analysis, and incident response.
+
+The repository also includes the development of custom tools, such as **FOXDD**, designed for forensic disk acquisition and evidence integrity verification using hash functions.
+
+The goal is to build an organized collection of knowledge, procedures, and tools that supports investigation documentation, practical forensic techniques, and continuous learning in the field of cybersecurity.
+
+**Main areas:** Digital Forensics · File System Analysis · Memory Forensics · Network Forensics · Malware Analysis · Incident Response.
+
+**Purpose:** Educational, research, and authorized professional activities.
+
+🔗 **Repository:** [Digital Forensics](https://github.com/martinmorente-dev/Digital-Forensics/tree/main)
+
 ## Labs and Write-ups
 
 Practical exercises completed during courses, platforms, or personal study. Each lab includes a write-up explaining the objective, methodology, commands, findings, and lessons learned.
