@@ -24,6 +24,7 @@ Me interesan especialmente:
 - Automatización y scripting de seguridad
 - DFIR (análisis forense y respuesta a incidentes)
 - Purple Team
+- Forense Digital
 
 ## Proyectos
 
@@ -70,11 +71,7 @@ Ejercicios prácticos realizados durante cursos, plataformas o estudio personal.
 - Kali Linux
 - Nmap
 - Wireshark
-- Burp Suite
-- Nikto
-- Hydra
-- Metasploit Framework
-- Searchsploit
+
 
 ### Herramientas
 
