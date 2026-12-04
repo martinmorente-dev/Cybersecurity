@@ -69,11 +69,6 @@ Practical exercises completed during courses, platforms, or personal study. Each
 - Kali Linux
 - Nmap
 - Wireshark
-- Burp Suite
-- Nikto
-- Hydra
-- Metasploit Framework
-- Searchsploit
 
 ### Tools
 
