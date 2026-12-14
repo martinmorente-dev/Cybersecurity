@@ -59,6 +59,7 @@ Ejercicios prácticos realizados durante cursos, plataformas o estudio personal.
 |---|---|---|---|
 | Laboratorios de Cisco CyberOps | Cisco Networking Academy | Respuesta a incidentes y seguridad de red | [Ver laboratorios](https://github.com/martinmorente-dev/Cisco-CyberOps-Labs/blob/main/README.es.md) |
 | Laboratorios de Ethical Hacker | Cisco Networking Academy | Hacking ético | [Ver laboratorios](https://github.com/martinmorente-dev/Ethical-Hacker-Labs) |
+| Hack My VM | Hack My VM | Hacking ético | [Ver laboratorio]([https://github.com/martinmorente-dev/Ethical-Hacker-Labs](https://github.com/martinmorente-dev/Hack-My-VM)) |
 
 <!-- AÑADIR en el futuro -->
 <!--| Laboratorios de TryHackMe | TryHackMe | Seguridad ofensiva y defensiva | [Ver laboratorios](labs/tryhackme/) |-->
