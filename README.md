@@ -58,7 +58,7 @@ Practical exercises completed during courses, platforms, or personal study. Each
 |---|---|---|---|
 | Cisco CyberOps Labs | Cisco Networking Academy | Incident response and network security | [View labs](https://github.com/martinmorente-dev/Cisco-CyberOps-Labs/blob/main/README.md) |
 | Ethical Hacker Labs | Cisco Networking Academy | Ethical hacking | [View labs](https://github.com/martinmorente-dev/Ethical-Hacker-Labs) |
-| Hack My VM | Hack My VM | Ethical hacking | [View labs]([https://github.com/martinmorente-dev/Ethical-Hacker-Labs](https://github.com/martinmorente-dev/Hack-My-VM)) |
+| Hack My VM | Hack My VM | Ethical hacking | [View labs](https://github.com/martinmorente-dev/Hack-My-VM) |
 
 <!-- ADD int he future  -->
 <!--| TryHackMe Labs | TryHackMe | Offensive and defensive security | [View labs](labs/tryhackme/) |-->
